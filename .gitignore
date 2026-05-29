@@ -1,0 +1,14 @@
+.utmp/
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+*.log
+# Bỏ qua Library của từng bài lab cụ thể
+2314288_lab0/Library/
+2314288_Lab1/Library/
+2314288_lab0/Temp/
+2314288_Lab1/Temp/
